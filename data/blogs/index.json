@@ -1,0 +1,10 @@
+[
+  {
+    "id": "ai-model-division-of-labor",
+    "title": "AI 模型分工工作技巧",
+    "tags": [],
+    "created": null,
+    "description": "把难题交给强模型判断，把边界清楚的改动交给轻量模型执行。一家公司不会让架构师包办接需求、写代码和跑测试，Agent 也可以这么分工。",
+    "updated": "2026-11-12"
+  }
+]
