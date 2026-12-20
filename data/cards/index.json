@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "groups": [
+    {
+      "id": "experience",
+      "eyebrow": "Experience",
+      "title": "经历",
+      "order": 0
+    },
+    {
+      "id": "work",
+      "eyebrow": "Work",
+      "title": "作品",
+      "order": 1
+    }
+  ],
+  "cards": [
+    {
+      "id": "exp-1",
+      "groupId": "experience",
+      "order": 0,
+      "title": "Alexander Doe",
+      "subtitle": "Senior Developer",
+      "badge": "Verified",
+      "status": "Active",
+      "metaLabel": "ID number",
+      "metaValue": "8901 2345 6789"
+    },
+    {
+      "id": "exp-2",
+      "groupId": "experience",
+      "order": 1,
+      "title": "Alexander Doe",
+      "subtitle": "Senior Developer",
+      "badge": "Verified",
+      "status": "Active",
+      "metaLabel": "ID number",
+      "metaValue": "8901 2345 6789"
+    },
+    {
+      "id": "exp-3",
+      "groupId": "experience",
+      "order": 2,
+      "title": "Alexander Doe",
+      "subtitle": "Senior Developer",
+      "badge": "Verified",
+      "status": "Active",
+      "metaLabel": "ID number",
+      "metaValue": "8901 2345 6789"
+    },
+    {
+      "id": "exp-4",
+      "groupId": "experience",
+      "order": 3,
+      "title": "Alexander Doe",
+      "subtitle": "Senior Developer",
+      "badge": "Verified",
+      "status": "Active",
+      "metaLabel": "ID number",
+      "metaValue": "8901 2345 6789"
+    },
+    {
+      "id": "work-1",
+      "groupId": "work",
+      "order": 0,
+      "title": "Alexander Doe",
+      "subtitle": "Senior Developer",
+      "badge": "Verified",
+      "status": "Active",
+      "metaLabel": "ID number",
+      "metaValue": "8901 2345 6789"
+    },
+    {
+      "id": "work-2",
+      "groupId": "work",
+      "order": 1,
+      "title": "Alexander Doe",
+      "subtitle": "Senior Developer",
+      "badge": "Verified",
+      "status": "Active",
+      "metaLabel": "ID number",
+      "metaValue": "8901 2345 6789"
+    },
+    {
+      "id": "work-3",
+      "groupId": "work",
+      "order": 2,
+      "title": "Alexander Doe",
+      "subtitle": "Senior Developer",
+      "badge": "Verified",
+      "status": "Active",
+      "metaLabel": "ID number",
+      "metaValue": "8901 2345 6789"
+    },
+    {
+      "id": "work-4",
+      "groupId": "work",
+      "order": 3,
+      "title": "Alexander Doe",
+      "subtitle": "Senior Developer",
+      "badge": "Verified",
+      "status": "Active",
+      "metaLabel": "ID number",
+      "metaValue": "8901 2345 6789"
+    }
+  ]
+}
